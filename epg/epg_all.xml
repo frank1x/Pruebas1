@@ -2,25 +2,6 @@
 <tv generator-info-name="EPG Processor">
   <channel id="DSPORTS.(ARG).dtvsp"><display-name lang="en">DSPORTS (ARG)</display-name><icon src="https://d1oq4398v5395a.cloudfront.net/Thumbnail.ashx?image=LOGOS/canales/AR/1610.png&amp;width=143&amp;height=148" /><icon src="https://d1oq4398v5395a.cloudfront.net/Thumbnail.ashx?image=LOGOS/canales/AR/1610.png&amp;width=143&amp;height=148" /><url>http://www.directvsports.com</url></channel>
   <channel id="DISCOVERY.HD.(DiscoveryHD).pe"><display-name lang="es">DISCOVERY HD (DiscoveryHD)</display-name><icon src="http://media.gvp.telefonica.com/storagearea0/IMAGES/00/06/52/6523534_45AEC952162CBFB0.png" /><url>http://www.movistar.com.pe</url></channel>
-  <programme start="20261204003000 +0000" stop="20261204010000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Pat Riley</title></programme>
-  <programme start="20261204010000 +0000" stop="20261204030000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias Nite</title></programme>
-  <programme start="20261204030000 +0000" stop="20261204050000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Bayer 04 Leverkusen vs. RB Leipzig</title></programme>
-  <programme start="20261204050000 +0000" stop="20261204060000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias Nite</title></programme>
-  <programme start="20261204060000 +0000" stop="20261204070000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias Nite</title></programme>
-  <programme start="20261204070000 +0000" stop="20261204080000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias Nite</title></programme>
-  <programme start="20261204080000 +0000" stop="20261204090000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias Nite</title></programme>
-  <programme start="20261204090000 +0000" stop="20261204100000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias Nite</title></programme>
-  <programme start="20261204100000 +0000" stop="20261204110000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias Nite</title></programme>
-  <programme start="20261204110000 +0000" stop="20261204130000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Barcelona vs. Atlético Madrid</title></programme>
-  <programme start="20261204130000 +0000" stop="20261204133000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">León de América</title></programme>
-  <programme start="20261204133000 +0000" stop="20261204140000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Todo en 30</title></programme>
-  <programme start="20261204140000 +0000" stop="20261204160000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias Lite</title></programme>
-  <programme start="20261204160000 +0000" stop="20261204173000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">De Fútbol Se Habla Así Argentina</title></programme>
-  <programme start="20261204173000 +0000" stop="20261204190000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261204190000 +0000" stop="20261204200000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Puede pasar</title></programme>
-  <programme start="20261204200000 +0000" stop="20261204213000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias Lite Tarde</title></programme>
-  <programme start="20261204213000 +0000" stop="20261204230000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Fútbol Total</title></programme>
-  <programme start="20261204230000 +0000" stop="20261205000000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">El juego</title></programme>
   <programme start="20261205000000 +0000" stop="20261205003000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Puro Concepto</title></programme>
   <programme start="20261205003000 +0000" stop="20261205010000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Goles agónicos épicos en el fútbol argentino</title></programme>
   <programme start="20261205010000 +0000" stop="20261205020000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Dsports Total</title></programme>
@@ -28,8 +9,8 @@
   <programme start="20261205030000 +0000" stop="20261205040000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Dsports Total</title></programme>
   <programme start="20261205040000 +0000" stop="20261205060000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Juventus vs. Sassuolo</title></programme>
   <programme start="20261205060000 +0000" stop="20261205070000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias Nite</title></programme>
-  <programme start="20261205070000 +0000" stop="20261205090000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias Nite</title></programme>
-  <programme start="20261205090000 +0000" stop="20261205100000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias Nite</title></programme>
+  <programme start="20261205070000 +0000" stop="20261205080000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias Nite</title></programme>
+  <programme start="20261205080000 +0000" stop="20261205100000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias Nite</title></programme>
   <programme start="20261205100000 +0000" stop="20261205110000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias Nite</title></programme>
   <programme start="20261205110000 +0000" stop="20261205113000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Martín Palermo</title></programme>
   <programme start="20261205113000 +0000" stop="20261205120000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Magazine CONMEBOL Sudamericana</title></programme>
@@ -51,7 +32,7 @@
   <programme start="20261206070000 +0000" stop="20261206090000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Real Racing vs. Deportivo de La Coruña</title></programme>
   <programme start="20261206090000 +0000" stop="20261206100000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
   <programme start="20261206100000 +0000" stop="20261206103000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">León de América</title></programme>
-  <programme start="20261206103000 +0000" stop="20261206123000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Real Racing vs. Deportivo de La Coruña</title></programme>
+  <programme start="20261206103000 +0000" stop="20261206123000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Croacia Sub-17 vs. Argentina Sub-17</title></programme>
   <programme start="20261206123000 +0000" stop="20261206125500 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Fútbol: Previa</title></programme>
   <programme start="20261206125500 +0000" stop="20261206150000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Osasuna vs. Elche</title></programme>
   <programme start="20261206150000 +0000" stop="20261206151000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Fútbol: Previa</title></programme>
@@ -59,8 +40,23 @@
   <programme start="20261206171500 +0000" stop="20261206173000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Messi del VHS a la gloria</title></programme>
   <programme start="20261206173000 +0000" stop="20261206180000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Goles agónicos épicos en el fútbol argentino</title></programme>
   <programme start="20261206180000 +0000" stop="20261206183000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Martín Palermo</title></programme>
-  <programme start="20261206183000 +0000" stop="20261206185000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Magazine CONMEBOL Sudamericana</title></programme>
+  <programme start="20261206183000 +0000" stop="20261206185000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Copa de Brasil: Grêmio vs. Palmeiras</title></programme>
   <programme start="20261206185000 +0000" stop="20261206213000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Grêmio vs. Palmeiras</title></programme>
-  <programme start="20261206213000 +0000" stop="20261206220000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">León de América</title></programme>
-  <programme start="20261206220000 +0000" stop="20261207000000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Barcelona vs. Celta Vigo</title></programme>
+  <programme start="20261206213000 +0000" stop="20261207000000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">River Plate vs. Independiente</title></programme>
+  <programme start="20261207000000 +0000" stop="20261207010000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Rosario Central vs. Boca Juniors</title></programme>
+  <programme start="20261207030000 +0000" stop="20261207043000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20261207043000 +0000" stop="20261207070000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Grêmio vs. Palmeiras</title></programme>
+  <programme start="20261207070000 +0000" stop="20261207090000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Getafe CF vs. Valencia</title></programme>
+  <programme start="20261207090000 +0000" stop="20261207103000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20261207103000 +0000" stop="20261207122000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Atlético de Madrid vs. Real Betis</title></programme>
+  <programme start="20261207122000 +0000" stop="20261207143000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Copa Mundial Sub-17 de la FIFA 2026</title></programme>
+  <programme start="20261207143000 +0000" stop="20261207152000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias Lite</title></programme>
+  <programme start="20261207152000 +0000" stop="20261207173000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Copa Mundial Sub-17 de la FIFA 2026</title></programme>
+  <programme start="20261207173000 +0000" stop="20261207183000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20261207183000 +0000" stop="20261207193000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Puede pasar</title></programme>
+  <programme start="20261207193000 +0000" stop="20261207195500 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Fútbol: Previa</title></programme>
+  <programme start="20261207195500 +0000" stop="20261207220000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Sevilla vs. Málaga CF</title></programme>
+  <programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Fútbol Total</title></programme>
+  <programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">El juego</title></programme>
 </tv>
