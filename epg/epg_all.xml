@@ -2,27 +2,6 @@
 <tv generator-info-name="EPG Processor">
   <channel id="DSPORTS.(ARG).dtvsp"><display-name lang="en">DSPORTS (ARG)</display-name><icon src="https://d1oq4398v5395a.cloudfront.net/Thumbnail.ashx?image=LOGOS/canales/AR/1610.png&amp;width=143&amp;height=148" /><icon src="https://d1oq4398v5395a.cloudfront.net/Thumbnail.ashx?image=LOGOS/canales/AR/1610.png&amp;width=143&amp;height=148" /><url>http://www.directvsports.com</url></channel>
   <channel id="DISCOVERY.HD.(DiscoveryHD).pe"><display-name lang="es">DISCOVERY HD (DiscoveryHD)</display-name><icon src="http://media.gvp.telefonica.com/storagearea0/IMAGES/00/06/52/6523534_45AEC952162CBFB0.png" /><url>http://www.movistar.com.pe</url></channel>
-  <programme start="20261222000000 +0000" stop="20261222010000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Más que fútbol</title></programme>
-  <programme start="20261222010000 +0000" stop="20261222020000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">El juego</title></programme>
-  <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Más que fútbol</title></programme>
-  <programme start="20261222040000 +0000" stop="20261222050000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261222050000 +0000" stop="20261222060000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261222070000 +0000" stop="20261222080000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261222100000 +0000" stop="20261222110000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261222110000 +0000" stop="20261222130000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Deportivo de La Coruña vs. Real Madrid</title></programme>
-  <programme start="20261222130000 +0000" stop="20261222133000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Rodolfo Arruabarrena</title></programme>
-  <programme start="20261222133000 +0000" stop="20261222140000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Laliga: Deportivo la Coruña vs. Real Madrid</title></programme>
-  <programme start="20261222140000 +0000" stop="20261222160000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261222160000 +0000" stop="20261222163000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">CONMEBOL Sudamericana: Atlético Mineiro vs. Boca Juniors</title></programme>
-  <programme start="20261222163000 +0000" stop="20261222170000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Coppa Italia: Lazio vs. Inter</title></programme>
-  <programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Especial: Enrique Macaya Márquez</title></programme>
-  <programme start="20261222180000 +0000" stop="20261222194500 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261222194500 +0000" stop="20261222223000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Inter de Milán vs. Lazio</title></programme>
-  <programme start="20261222223000 +0000" stop="20261222233000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Fútbol Total</title></programme>
   <programme start="20261222233000 +0000" stop="20261223003000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
   <programme start="20261223003000 +0000" stop="20261223030000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Inter de Milán vs. Lazio</title></programme>
   <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
@@ -64,4 +43,30 @@
   <programme start="20261224203000 +0000" stop="20261224213000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Especial: Enrique Macaya Márquez</title></programme>
   <programme start="20261224213000 +0000" stop="20261224230000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Especial despedidas</title></programme>
   <programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Especial Mundial</title></programme>
+  <programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">100pre Messi</title></programme>
+  <programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Simplemente Diego: El partido</title></programme>
+  <programme start="20261225010000 +0000" stop="20261225030000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Inglaterra vs. Argentina</title></programme>
+  <programme start="20261225030000 +0000" stop="20261225043000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">The Story of FIFA World Cup 2026</title></programme>
+  <programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Messi vs. Cristiano, Temporada 5: Liga-copas 2013/14, parte 1</title></programme>
+  <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Messi vs. Cristiano, Temporada 5: Liga-copas 2013/14, parte 2</title></programme>
+  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Cristiano vs. Messi. Temporada 6: Liga y copas</title></programme>
+  <programme start="20261225060000 +0000" stop="20261225063000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Cristiano vs. Messi, temporada 7</title></programme>
+  <programme start="20261225063000 +0000" stop="20261225070000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Cristiano vs. Messi, temporada 8</title></programme>
+  <programme start="20261225070000 +0000" stop="20261225073000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Cristiano vs. Messi, temporada 9</title></programme>
+  <programme start="20261225073000 +0000" stop="20261225080000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Messi: Last Dance Barcelona 20/21</title></programme>
+  <programme start="20261225080000 +0000" stop="20261225090000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Especial Mundial</title></programme>
+  <programme start="20261225090000 +0000" stop="20261225100000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Especial Mundial</title></programme>
+  <programme start="20261225100000 +0000" stop="20261225110000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Especial Mundial</title></programme>
+  <programme start="20261225110000 +0000" stop="20261225130000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Barcelona vs. Real Sociedad de Fútbol</title></programme>
+  <programme start="20261225130000 +0000" stop="20261225133000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Rodolfo Arruabarrena</title></programme>
+  <programme start="20261225133000 +0000" stop="20261225140000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Agostina Hein</title></programme>
+  <programme start="20261225140000 +0000" stop="20261225163000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Atlético Mineiro vs. Boca Juniors</title></programme>
+  <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Supercopa de Italia: Inter vs. Lazio</title></programme>
+  <programme start="20261225170000 +0000" stop="20261225180000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Polideportivo</title></programme>
+  <programme start="20261225180000 +0000" stop="20261225183000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Copa Mundial de la FIFA 2026: Argentina vs. Cabo Verde</title></programme>
+  <programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Copa Mundial de la FIFA 2026: Argentina vs. Egipto</title></programme>
+  <programme start="20261225190000 +0000" stop="20261225193000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Copa Mundial de la FIFA 2026: Argentina vs. Suiza</title></programme>
+  <programme start="20261225193000 +0000" stop="20261225213000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Inglaterra vs. Argentina</title></programme>
+  <programme start="20261225213000 +0000" stop="20261225230000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Especial Mundial, parte 1</title></programme>
+  <programme start="20261225230000 +0000" stop="20261226000000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Polideportivo</title></programme>
 </tv>
