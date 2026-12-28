@@ -2,25 +2,6 @@
 <tv generator-info-name="EPG Processor">
   <channel id="DSPORTS.(ARG).dtvsp"><display-name lang="en">DSPORTS (ARG)</display-name><icon src="https://d1oq4398v5395a.cloudfront.net/Thumbnail.ashx?image=LOGOS/canales/AR/1610.png&amp;width=143&amp;height=148" /><icon src="https://d1oq4398v5395a.cloudfront.net/Thumbnail.ashx?image=LOGOS/canales/AR/1610.png&amp;width=143&amp;height=148" /><url>http://www.directvsports.com</url></channel>
   <channel id="DISCOVERY.HD.(DiscoveryHD).pe"><display-name lang="es">DISCOVERY HD (DiscoveryHD)</display-name><icon src="http://media.gvp.telefonica.com/storagearea0/IMAGES/00/06/52/6523534_45AEC952162CBFB0.png" /><url>http://www.movistar.com.pe</url></channel>
-  <programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261227010000 +0000" stop="20261227033000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Todos los goles</title></programme>
-  <programme start="20261227033000 +0000" stop="20261227053000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Inglaterra vs. Argentina</title></programme>
-  <programme start="20261227053000 +0000" stop="20261227060000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Messi: Especial goles 2026</title></programme>
-  <programme start="20261227060000 +0000" stop="20261227070000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261227070000 +0000" stop="20261227080000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261227080000 +0000" stop="20261227090000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261227090000 +0000" stop="20261227100000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261227100000 +0000" stop="20261227105500 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261227105500 +0000" stop="20261227130000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Asisa Joventut vs. Kids&amp;Us Manresa</title></programme>
-  <programme start="20261227130000 +0000" stop="20261227133000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">100pre Messi</title></programme>
-  <programme start="20261227133000 +0000" stop="20261227140000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">100pre Messi</title></programme>
-  <programme start="20261227140000 +0000" stop="20261227143000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">100pre Messi</title></programme>
-  <programme start="20261227143000 +0000" stop="20261227150000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">100pre Messi</title></programme>
-  <programme start="20261227150000 +0000" stop="20261227175500 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">La despedida de Messi</title></programme>
-  <programme start="20261227175500 +0000" stop="20261227200000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">FIATC Girona vs. Valencia Basket</title></programme>
-  <programme start="20261227200000 +0000" stop="20261227203000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Simplemente Diego: El partido</title></programme>
-  <programme start="20261227203000 +0000" stop="20261227210000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Copa Mundial de la FIFA 2026: Inglaterra vs. Argentina</title></programme>
-  <programme start="20261227210000 +0000" stop="20261227233000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Todos los goles</title></programme>
   <programme start="20261227233000 +0000" stop="20261228000000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Messi: Especial goles 2026</title></programme>
   <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
   <programme start="20261228010000 +0000" stop="20261228033000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Inter de Milán vs. Lazio</title></programme>
@@ -59,4 +40,25 @@
   <programme start="20261229200000 +0000" stop="20261229203000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Simplemente Diego: El Salvador</title></programme>
   <programme start="20261229203000 +0000" stop="20261229230000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Benfica vs. Sporting Club de Portugal</title></programme>
   <programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20261230000000 +0000" stop="20261230013000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Especial Mundial, parte 3</title></programme>
+  <programme start="20261230013000 +0000" stop="20261230033000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Octavos de final: Brasil vs. Noruega</title></programme>
+  <programme start="20261230033000 +0000" stop="20261230040000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Copa De Brasil: Final: Gremio vs. Palmeiras</title></programme>
+  <programme start="20261230040000 +0000" stop="20261230050000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20261230070000 +0000" stop="20261230080000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20261230080000 +0000" stop="20261230090000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20261230090000 +0000" stop="20261230100000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20261230110000 +0000" stop="20261230130000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Real Madrid vs. FC Barcelona</title></programme>
+  <programme start="20261230130000 +0000" stop="20261230133000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Cristiano vs. Messi, temporada 8</title></programme>
+  <programme start="20261230133000 +0000" stop="20261230140000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Copa Mundial de la FIFA 2026: México vs. Inglaterra</title></programme>
+  <programme start="20261230140000 +0000" stop="20261230163000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Final: España Sub-17 vs. Italia Sub-17</title></programme>
+  <programme start="20261230163000 +0000" stop="20261230170000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">CONMEBOL Sudamericana: Atlético Mineiro vs. Boca Juniors</title></programme>
+  <programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20261230180000 +0000" stop="20261230200000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Barcelona vs. Real Madrid</title></programme>
+  <programme start="20261230200000 +0000" stop="20261230203000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Simplemente Diego: Regreso a la Selección</title></programme>
+  <programme start="20261230203000 +0000" stop="20261230213000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Especial Mundial</title></programme>
+  <programme start="20261230213000 +0000" stop="20261230230000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Especial CR7</title></programme>
+  <programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
 </tv>
