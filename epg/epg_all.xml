@@ -1,27 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="EPG Processor">
   <channel id="DSPORTS.(ARG).dtvsp"><display-name lang="en">DSPORTS (ARG)</display-name><icon src="https://d1oq4398v5395a.cloudfront.net/Thumbnail.ashx?image=LOGOS/canales/AR/1610.png&amp;width=143&amp;height=148" /><icon src="https://d1oq4398v5395a.cloudfront.net/Thumbnail.ashx?image=LOGOS/canales/AR/1610.png&amp;width=143&amp;height=148" /><url>http://www.directvsports.com</url></channel>
-  <programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Especial: Copa Brasil 2026</title></programme>
-  <programme start="20261231010000 +0000" stop="20261231030000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Inglaterra vs. Argentina</title></programme>
-  <programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261231040000 +0000" stop="20261231050000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261231050000 +0000" stop="20261231060000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261231060000 +0000" stop="20261231070000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261231070000 +0000" stop="20261231080000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20261231110000 +0000" stop="20261231130000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Real Madrid vs. Barcelona: El Clásico 09/10</title></programme>
-  <programme start="20261231130000 +0000" stop="20261231133000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Cristiano vs. Messi, temporada 9</title></programme>
-  <programme start="20261231133000 +0000" stop="20261231140000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Copa Mundial de la FIFA 2026: Francia vs. Inglaterra</title></programme>
-  <programme start="20261231140000 +0000" stop="20261231143000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Messi: Especial goles 2026</title></programme>
-  <programme start="20261231143000 +0000" stop="20261231170000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Todos los goles</title></programme>
-  <programme start="20261231170000 +0000" stop="20261231180000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Especial: Fútbol sudamericano</title></programme>
-  <programme start="20261231180000 +0000" stop="20261231200000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Atlético de Madrid vs. Barcelona</title></programme>
-  <programme start="20261231200000 +0000" stop="20261231203000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Simplemente Diego: El último Título</title></programme>
-  <programme start="20261231203000 +0000" stop="20261231213000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Especial: Enrique Macaya Márquez</title></programme>
-  <programme start="20261231213000 +0000" stop="20261231230000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Especial: Jugador fútbol total</title></programme>
-  <programme start="20261231230000 +0000" stop="20270101000000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Especial: Fútbol sudamericano</title></programme>
   <programme start="20270101000000 +0000" stop="20270101003000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Copa Mundial de la FIFA 2026: Inglaterra vs. Argentina</title></programme>
   <programme start="20270101003000 +0000" stop="20270101030000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Todos los goles</title></programme>
   <programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">100pre Messi</title></programme>
@@ -56,19 +35,42 @@
   <programme start="20270102060000 +0000" stop="20270102070000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Fútbol Europeo</title></programme>
   <programme start="20270102070000 +0000" stop="20270102080000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Fútbol Europeo</title></programme>
   <programme start="20270102080000 +0000" stop="20270102090000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Fútbol Europeo</title></programme>
-  <programme start="20270102090000 +0000" stop="20270102100000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
-  <programme start="20270102100000 +0000" stop="20270102110000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20270102090000 +0000" stop="20270102100000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Especial: Copa Brasil 2026</title></programme>
+  <programme start="20270102100000 +0000" stop="20270102110000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Especial: Fútbol sudamericano</title></programme>
   <programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Messi Blaugrana: Los 26 Goles Al Real Madrid</title></programme>
   <programme start="20270102113000 +0000" stop="20270102120000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Messi Blaugrana: Final Copa Del Rey 2015</title></programme>
   <programme start="20270102120000 +0000" stop="20270102123000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Messi Blaugrana: Campeón Supercopa de España 2013</title></programme>
   <programme start="20270102123000 +0000" stop="20270102125500 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Rayo Vallecano vs. Atlético de Madrid</title></programme>
-  <programme start="20270102125500 +0000" stop="20270102150000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Rayo Vallecano vs. Atlético de Madrid</title></programme>
+  <programme start="20270102125500 +0000" stop="20270102150000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Rayo Vallecano vs. Atlético Madrid</title></programme>
   <programme start="20270102150000 +0000" stop="20270102151000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Fútbol: Previa</title></programme>
-  <programme start="20270102151000 +0000" stop="20270102171500 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Levante vs. Valencia</title></programme>
+  <programme start="20270102151000 +0000" stop="20270102171500 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Levante UD vs. Valencia CF</title></programme>
   <programme start="20270102171500 +0000" stop="20270102173000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Javi Hernández</title></programme>
-  <programme start="20270102173000 +0000" stop="20270102193000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Rayo Vallecano vs. Atlético de Madrid</title></programme>
+  <programme start="20270102173000 +0000" stop="20270102193000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Rayo Vallecano vs. Atlético Madrid</title></programme>
   <programme start="20270102193000 +0000" stop="20270102202500 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Especial: Enrique Macaya Márquez</title></programme>
   <programme start="20270102202500 +0000" stop="20270102223000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Sporting Club de Portugal vs. Santa Clara</title></programme>
   <programme start="20270102223000 +0000" stop="20270102233000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
   <programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Anuario 2026</title></programme>
+  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Rayo Vallecano vs. Atlético Madrid</title></programme>
+  <programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20270103040000 +0000" stop="20270103050000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20270103060000 +0000" stop="20270103070000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20270103070000 +0000" stop="20270103080000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20270103080000 +0000" stop="20270103090000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20270103090000 +0000" stop="20270103100000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20270103100000 +0000" stop="20270103110000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20270103110000 +0000" stop="20270103113000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Cristiano vs. Messi. Temporada 6: Liga y copas</title></programme>
+  <programme start="20270103113000 +0000" stop="20270103120000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Cristiano vs. Messi, temporada 7</title></programme>
+  <programme start="20270103120000 +0000" stop="20270103123000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Messi Blaugrana: Campeón Supercopa de España 2013</title></programme>
+  <programme start="20270103123000 +0000" stop="20270103125500 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Fútbol: Previa</title></programme>
+  <programme start="20270103125500 +0000" stop="20270103150000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Villarreal vs. Sevilla</title></programme>
+  <programme start="20270103150000 +0000" stop="20270103151000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Real Madrid vs. Getafe</title></programme>
+  <programme start="20270103151000 +0000" stop="20270103171500 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Real Madrid vs. Getafe CF</title></programme>
+  <programme start="20270103171500 +0000" stop="20270103172500 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Fútbol: Previa</title></programme>
+  <programme start="20270103172500 +0000" stop="20270103193000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Málaga CF vs. Elche CF</title></programme>
+  <programme start="20270103193000 +0000" stop="20270103213000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Espanyol vs. Barcelona</title></programme>
+  <programme start="20270103213000 +0000" stop="20270103223000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Especial: Copa Brasil 2026</title></programme>
+  <programme start="20270103223000 +0000" stop="20270103233000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">DSPORTS Noticias</title></programme>
+  <programme start="20270103233000 +0000" stop="20270104000000 +0000" channel="DSPORTS.(ARG).dtvsp"><title lang="en">Luis Suárez</title></programme>
 </tv>
